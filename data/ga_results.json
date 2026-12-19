@@ -1,291 +1,270 @@
 {
-  "run_timestamp": "2026-12-18T07:32:13.048477+00:00",
+  "run_timestamp": "2026-12-19T07:14:22.415266+00:00",
   "parameters": {
-    "packages": 199,
-    "trucks": 11,
+    "packages": 225,
+    "trucks": 13,
     "capacity": 20,
-    "refrig_trucks": 4,
-    "deadline_pct": 0.2,
+    "refrig_trucks": 5,
+    "deadline_pct": 0.27,
     "delay_pct": 0.26,
-    "refrig_pct": 0.26,
+    "refrig_pct": 0.31,
     "pop_size": 500,
     "generations": 10000,
     "mutation_rate": 0.05,
-    "seed": 20261218
+    "seed": 20261219
   },
-  "final_score": 52510.5,
+  "final_score": 94268.3,
   "summary": {
-    "total_fleet_mileage": 250.5,
-    "deadline_violations": 1,
-    "refrig_violations": 6,
-    "capacity_violations": 9
+    "total_fleet_mileage": 268.3,
+    "deadline_violations": 0,
+    "refrig_violations": 23,
+    "capacity_violations": 4
   },
   "convergence": [
     {
       "generation": 0,
-      "score": 133409.7,
-      "distance_score": 549.7,
-      "minutes_late": 946.0000000000001,
-      "late_count": 17
+      "score": 212835.26666666666,
+      "distance_score": 558.5999999999998,
+      "minutes_late": 2667.666666666667,
+      "late_count": 78
     },
     {
       "generation": 50,
-      "score": 71361.53333333333,
-      "distance_score": 508.19999999999993,
-      "minutes_late": 685.3333333333334,
-      "late_count": 20
+      "score": 127103.3,
+      "distance_score": 583.3000000000001,
+      "minutes_late": 1392.0,
+      "late_count": 43
     },
     {
       "generation": 100,
-      "score": 56426.96666666667,
-      "distance_score": 510.3,
-      "minutes_late": 211.66666666666666,
-      "late_count": 9
+      "score": 100926.7,
+      "distance_score": 576.7000000000002,
+      "minutes_late": 435.0,
+      "late_count": 10
     },
     {
       "generation": 150,
-      "score": 55142.86666666667,
-      "distance_score": 416.20000000000005,
-      "minutes_late": 152.66666666666666,
-      "late_count": 6
+      "score": 96616.2,
+      "distance_score": 546.1999999999999,
+      "minutes_late": 107.0,
+      "late_count": 5
     },
     {
       "generation": 200,
-      "score": 53098.13333333333,
-      "distance_score": 424.80000000000007,
-      "minutes_late": 7.333333333333333,
-      "late_count": 3
+      "score": 95767.26666666666,
+      "distance_score": 490.59999999999985,
+      "minutes_late": 47.666666666666664,
+      "late_count": 4
     },
     {
       "generation": 250,
-      "score": 52625.1,
-      "distance_score": 365.1000000000001,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 95673.26666666666,
+      "distance_score": 426.59999999999985,
+      "minutes_late": 44.666666666666664,
+      "late_count": 4
     },
     {
       "generation": 300,
-      "score": 52586.6,
-      "distance_score": 326.6,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 95075.1,
+      "distance_score": 385.09999999999997,
+      "minutes_late": 9.0,
+      "late_count": 3
     },
     {
       "generation": 350,
-      "score": 52569.0,
-      "distance_score": 309.0,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94353.5,
+      "distance_score": 353.5000000000001,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 400,
-      "score": 52547.8,
-      "distance_score": 287.8,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94329.7,
+      "distance_score": 329.7,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 450,
-      "score": 52543.1,
-      "distance_score": 283.1,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94319.1,
+      "distance_score": 319.09999999999997,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 500,
-      "score": 52534.9,
-      "distance_score": 274.90000000000003,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94314.7,
+      "distance_score": 314.70000000000005,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 550,
-      "score": 52530.7,
-      "distance_score": 270.7,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94307.0,
+      "distance_score": 306.99999999999994,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 600,
-      "score": 52527.8,
-      "distance_score": 267.8,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94302.4,
+      "distance_score": 302.40000000000003,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 650,
-      "score": 52526.6,
-      "distance_score": 266.6,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94298.5,
+      "distance_score": 298.50000000000006,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 700,
-      "score": 52525.6,
-      "distance_score": 265.6,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94287.8,
+      "distance_score": 287.80000000000007,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 750,
-      "score": 52523.0,
-      "distance_score": 263.0,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94283.8,
+      "distance_score": 283.79999999999995,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 800,
-      "score": 52521.8,
-      "distance_score": 261.80000000000007,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94282.0,
+      "distance_score": 282.0,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 850,
-      "score": 52517.5,
-      "distance_score": 257.5,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94278.4,
+      "distance_score": 278.40000000000003,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 900,
-      "score": 52514.6,
-      "distance_score": 254.6,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94277.7,
+      "distance_score": 277.7,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 950,
-      "score": 52514.1,
-      "distance_score": 254.10000000000002,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94277.2,
+      "distance_score": 277.2,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1000,
-      "score": 52514.0,
-      "distance_score": 254.00000000000003,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94274.7,
+      "distance_score": 274.7,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1050,
-      "score": 52513.3,
-      "distance_score": 253.30000000000007,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94272.2,
+      "distance_score": 272.2,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1100,
-      "score": 52510.6,
-      "distance_score": 250.60000000000005,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94271.6,
+      "distance_score": 271.6,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1150,
-      "score": 52510.6,
-      "distance_score": 250.60000000000005,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94271.0,
+      "distance_score": 271.00000000000006,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1200,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94271.0,
+      "distance_score": 271.00000000000006,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1250,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94270.8,
+      "distance_score": 270.80000000000007,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1300,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94270.5,
+      "distance_score": 270.50000000000006,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1350,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94269.4,
+      "distance_score": 269.40000000000003,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1400,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94269.1,
+      "distance_score": 269.1000000000001,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1450,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94268.3,
+      "distance_score": 268.3,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1500,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94268.3,
+      "distance_score": 268.3,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1550,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94268.3,
+      "distance_score": 268.3,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1600,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94268.3,
+      "distance_score": 268.3,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
       "generation": 1650,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "score": 94268.3,
+      "distance_score": 268.3,
+      "minutes_late": 0,
+      "late_count": 0
     },
     {
-      "generation": 1700,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
-    },
-    {
-      "generation": 1750,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
-    },
-    {
-      "generation": 1800,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
-    },
-    {
-      "generation": 1806,
-      "score": 52510.5,
-      "distance_score": 250.50000000000006,
-      "minutes_late": 6.0,
-      "late_count": 1
+      "generation": 1653,
+      "score": 94268.3,
+      "distance_score": 268.3,
+      "minutes_late": 0,
+      "late_count": 0
     }
   ],
   "routes": [
@@ -294,73 +273,64 @@
       "stops": [
         {
           "package_ids": [
-            17,
-            134
+            47,
+            202,
+            109,
+            161
           ],
-          "address": "4300 S 1300 E, Millcreek, UT 84117",
-          "arrival_time": "2000-01-01T09:36:00",
+          "address": "1488 4800 S, Salt Lake City, UT 84123",
+          "arrival_time": "2000-01-01T09:37:40",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            188,
-            111,
-            71,
-            101
-          ],
-          "address": "5383 South 900 East #104, Salt Lake City, UT 84117",
-          "arrival_time": "2000-01-01T09:42:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            29,
-            93
+            30,
+            64
           ],
           "address": "6200 S State St, Murray, UT 84107",
-          "arrival_time": "2000-01-01T09:49:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            10,
-            14,
-            34,
-            64,
-            155
-          ],
-          "address": "6400 S 300 W, Murray, UT 84107",
-          "arrival_time": "2000-01-01T09:51:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            154,
-            22,
-            62,
-            102,
-            182
-          ],
-          "address": "5600 S 300 W, Murray, UT 84107",
-          "arrival_time": "2000-01-01T09:54:00",
+          "arrival_time": "2000-01-01T09:42:00",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            13,
-            58,
-            159
+            72,
+            106,
+            172
           ],
-          "address": "450 E Vine St, Murray, UT 84107",
-          "arrival_time": "2000-01-01T09:59:00",
+          "address": "10200 S 1300 E, Sandy, UT 84092",
+          "arrival_time": "2000-01-01T10:02:40",
           "status": "N/A"
         },
         {
           "package_ids": [
-            98
+            33,
+            111,
+            152
           ],
-          "address": "4400 S 700 E, Salt Lake City, UT 84107",
-          "arrival_time": "2000-01-01T10:01:40",
+          "address": "7200 S 1300 E, Midvale, UT 84047",
+          "arrival_time": "2000-01-01T10:18:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            12,
+            146,
+            163
+          ],
+          "address": "6351 South 900 East, Murray, UT 84121",
+          "arrival_time": "2000-01-01T10:24:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            60,
+            75,
+            92,
+            144,
+            193
+          ],
+          "address": "5383 South 900 East #104, Salt Lake City, UT 84117",
+          "arrival_time": "2000-01-01T10:24:20",
           "status": "N/A"
         }
       ]
@@ -370,78 +340,67 @@
       "stops": [
         {
           "package_ids": [
-            24,
-            23,
-            195
-          ],
-          "address": "2780 S Main St, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:33:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            30,
-            12
-          ],
-          "address": "3060 Lester St, West Valley City, UT 84119",
-          "arrival_time": "2000-01-01T09:41:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            44,
-            65,
-            66,
-            92,
-            113
-          ],
-          "address": "3575 W Valley Central Station bus Loop, West Valley City, UT 84119",
-          "arrival_time": "2000-01-01T09:45:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            20,
-            104,
-            112,
-            135,
-            156
-          ],
-          "address": "5200 S 4400 W, Kearns, UT 84118",
-          "arrival_time": "2000-01-01T09:58:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            79,
-            143,
-            33
-          ],
-          "address": "7800 S State St, Midvale, UT 84047",
-          "arrival_time": "2000-01-01T10:15:20",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            0,
-            164,
-            86
-          ],
-          "address": "8000 S 700 E, Sandy, UT 84070",
-          "arrival_time": "2000-01-01T10:21:00",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
+            55,
             4,
-            84,
-            90,
-            186,
-            198
+            65,
+            135
           ],
-          "address": "7200 S 1300 E, Midvale, UT 84047",
-          "arrival_time": "2000-01-01T10:26:00",
-          "status": "N/A"
+          "address": "2250 N 1200 W, Salt Lake City, UT 84116",
+          "arrival_time": "2000-01-01T09:53:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            46,
+            68,
+            27,
+            31
+          ],
+          "address": "1480 N 2200 W, Salt Lake City, UT 84116",
+          "arrival_time": "2000-01-01T09:54:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            62,
+            44,
+            96
+          ],
+          "address": "2100 N Redwood Rd, Salt Lake City, UT 84116",
+          "arrival_time": "2000-01-01T09:56:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            164,
+            95,
+            127
+          ],
+          "address": "1900 W North Temple, Salt Lake City, UT 84116",
+          "arrival_time": "2000-01-01T09:57:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            166,
+            121,
+            123
+          ],
+          "address": "670 S 700 E, Salt Lake City, UT 84102",
+          "arrival_time": "2000-01-01T10:07:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            48,
+            41,
+            76,
+            97,
+            98
+          ],
+          "address": "3120 S Highland Dr, Salt Lake City, UT 84106",
+          "arrival_time": "2000-01-01T10:16:40",
+          "status": "ON TIME"
         }
       ]
     },
@@ -450,71 +409,64 @@
       "stops": [
         {
           "package_ids": [
-            57,
-            49,
-            80
+            67,
+            37,
+            69,
+            141,
+            148
           ],
-          "address": "1300 N 5600 W, Salt Lake City, UT 84116",
-          "arrival_time": "2000-01-01T09:57:00",
+          "address": "2530 S 500 E, Salt Lake City, UT 84106",
+          "arrival_time": "2000-01-01T09:35:00",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            72,
-            153
+            114,
+            188,
+            214
           ],
-          "address": "2250 N 1200 W, Salt Lake City, UT 84116",
-          "arrival_time": "2000-01-01T10:07:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            11,
-            100
-          ],
-          "address": "3300 S 8400 W, Magna, UT 84044",
-          "arrival_time": "2000-01-01T10:37:00",
+          "address": "1710 S Redwood Rd, Salt Lake City, UT 84104",
+          "arrival_time": "2000-01-01T09:43:20",
           "status": "N/A"
         },
         {
           "package_ids": [
             138,
-            110,
-            150
+            173
           ],
-          "address": "4800 W Magna Main St, Magna, UT 84044",
-          "arrival_time": "2000-01-01T10:39:40",
+          "address": "3060 Lester St, West Valley City, UT 84119",
+          "arrival_time": "2000-01-01T09:50:40",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            87,
-            142,
-            149
+            132,
+            34,
+            58
           ],
-          "address": "4820 S 4000 W, West Valley City, UT 84120",
-          "arrival_time": "2000-01-01T10:54:00",
+          "address": "3365 S 900 W, Salt Lake City, UT 84119",
+          "arrival_time": "2000-01-01T09:53:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            32,
+            89,
+            175
+          ],
+          "address": "3640 S 700 W, Salt Lake City, UT 84119",
+          "arrival_time": "2000-01-01T09:56:20",
           "status": "N/A"
         },
         {
           "package_ids": [
-            61,
-            82,
-            94,
-            184
+            26,
+            99,
+            101,
+            105
           ],
-          "address": "2600 Taylorsville Blvd, Salt Lake City, UT 84118",
-          "arrival_time": "2000-01-01T10:58:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            7,
-            158,
-            160
-          ],
-          "address": "4600 S West Temple, Murray, UT 84107",
-          "arrival_time": "2000-01-01T11:05:20",
+          "address": "1700 W 4700 S, Taylorsville, UT 84123",
+          "arrival_time": "2000-01-01T10:02:20",
           "status": "N/A"
         }
       ]
@@ -524,73 +476,65 @@
       "stops": [
         {
           "package_ids": [
-            121
-          ],
-          "address": "11800 S River Heights Dr, South Jordan, UT 84095",
-          "arrival_time": "2000-01-01T09:06:00",
-          "status": "LATE"
-        },
-        {
-          "package_ids": [
             77,
-            85,
-            109,
-            165,
-            169
+            122,
+            142,
+            150
           ],
-          "address": "6700 S 4000 W, West Jordan, UT 84084",
-          "arrival_time": "2000-01-01T09:30:00",
+          "address": "2780 S Main St, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T08:03:40",
           "status": "N/A"
         },
         {
           "package_ids": [
-            31,
-            118,
-            127,
-            171
+            212,
+            222,
+            195,
+            11
           ],
-          "address": "4100 S 4000 W, West Valley City, UT 84120",
-          "arrival_time": "2000-01-01T09:41:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            179
-          ],
-          "address": "2010 W 500 S, Salt Lake City, UT 84104",
-          "arrival_time": "2000-01-01T09:53:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            147,
-            193
-          ],
-          "address": "1234 W 2100 S, Salt Lake City, UT 84119",
-          "arrival_time": "2000-01-01T09:54:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            63,
-            76,
-            81,
-            191
-          ],
-          "address": "195 W Oakland Ave, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:56:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            74,
-            26,
-            40,
-            194
-          ],
-          "address": "177 W Price Ave, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:56:40",
+          "address": "1710 S Redwood Rd, Salt Lake City, UT 84104",
+          "arrival_time": "2000-01-01T08:10:40",
           "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            192,
+            56,
+            158,
+            218
+          ],
+          "address": "860 E 4800 S, Salt Lake City, UT 84107",
+          "arrival_time": "2000-01-01T08:29:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            81,
+            137,
+            116
+          ],
+          "address": "10600 S Sego Lily Dr, Sandy, UT 84094",
+          "arrival_time": "2000-01-01T08:55:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            86,
+            191,
+            216
+          ],
+          "address": "6400 S 300 W, Murray, UT 84107",
+          "arrival_time": "2000-01-01T09:17:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            117,
+            118
+          ],
+          "address": "4580 S 2300 E, Holladay, UT 84117",
+          "arrival_time": "2000-01-01T09:32:20",
+          "status": "N/A"
         }
       ]
     },
@@ -599,64 +543,73 @@
       "stops": [
         {
           "package_ids": [
-            167,
-            168
+            17,
+            25,
+            39,
+            73,
+            178
+          ],
+          "address": "7800 S State St, Midvale, UT 84047",
+          "arrival_time": "2000-01-01T09:48:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            8,
+            74
+          ],
+          "address": "7400 S Redwood Rd, West Jordan, UT 84084",
+          "arrival_time": "2000-01-01T10:00:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            40,
+            186,
+            200
+          ],
+          "address": "6700 S 4000 W, West Jordan, UT 84084",
+          "arrival_time": "2000-01-01T10:02:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            22,
+            125,
+            162,
+            219
+          ],
+          "address": "5200 S 4400 W, Kearns, UT 84118",
+          "arrival_time": "2000-01-01T10:06:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            16,
+            194
+          ],
+          "address": "4550 W 5400 S, Kearns, UT 84118",
+          "arrival_time": "2000-01-01T10:08:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            104,
+            5,
+            203
+          ],
+          "address": "3575 W Valley Central Station bus Loop, West Valley City, UT 84119",
+          "arrival_time": "2000-01-01T10:21:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            38,
+            139,
+            147
           ],
           "address": "380 W 2880 S, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:35:20",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            55,
-            50,
-            96,
-            103,
-            170
-          ],
-          "address": "3148 S 1100 W, Salt Lake City, UT 84119",
-          "arrival_time": "2000-01-01T09:38:00",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            32,
-            106,
-            119,
-            130,
-            166
-          ],
-          "address": "3200 W 3100 S, West Valley City, UT 84119",
-          "arrival_time": "2000-01-01T09:41:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            175
-          ],
-          "address": "2900 W 2100 S, Salt Lake City, UT 84119",
-          "arrival_time": "2000-01-01T09:46:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            28,
-            133,
-            148
-          ],
-          "address": "1060 Dalton Ave S, Salt Lake City, UT 84104",
-          "arrival_time": "2000-01-01T09:49:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            3,
-            41,
-            99,
-            105
-          ],
-          "address": "3595 Main St, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:56:00",
+          "arrival_time": "2000-01-01T10:29:40",
           "status": "N/A"
         }
       ]
@@ -666,66 +619,59 @@
       "stops": [
         {
           "package_ids": [
-            6,
-            89,
-            145
+            190,
+            159
           ],
-          "address": "3800 S West Temple, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:32:40",
+          "address": "230 W 5300 S, Murray, UT 84107",
+          "arrival_time": "2000-01-01T08:09:00",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            68,
-            139,
-            162
+            103
           ],
-          "address": "3640 S 700 W, Salt Lake City, UT 84119",
-          "arrival_time": "2000-01-01T09:35:00",
+          "address": "2600 Taylorsville Blvd, Salt Lake City, UT 84118",
+          "arrival_time": "2000-01-01T08:15:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            87,
+            113,
+            149
+          ],
+          "address": "4820 S 4000 W, West Valley City, UT 84120",
+          "arrival_time": "2000-01-01T08:19:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            18,
+            21,
+            156
+          ],
+          "address": "4800 W Magna Main St, Magna, UT 84044",
+          "arrival_time": "2000-01-01T08:34:00",
           "status": "N/A"
         },
         {
           "package_ids": [
-            9,
-            37
+            136,
+            183,
+            2,
+            130
           ],
-          "address": "6100 W 3500 S, West Valley City, UT 84128",
-          "arrival_time": "2000-01-01T09:51:40",
-          "status": "N/A"
+          "address": "3300 S 8400 W, Magna, UT 84044",
+          "arrival_time": "2000-01-01T08:36:40",
+          "status": "ON TIME"
         },
         {
           "package_ids": [
-            53
+            28,
+            205
           ],
-          "address": "4550 W 5400 S, Kearns, UT 84118",
-          "arrival_time": "2000-01-01T10:04:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            27,
-            177
-          ],
-          "address": "1700 W 4700 S, Taylorsville, UT 84123",
-          "arrival_time": "2000-01-01T10:13:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            35
-          ],
-          "address": "5500 S Redwood Rd, Taylorsville, UT 84123",
-          "arrival_time": "2000-01-01T10:16:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            70,
-            108,
-            122
-          ],
-          "address": "230 W 5300 S, Murray, UT 84107",
-          "arrival_time": "2000-01-01T10:19:00",
+          "address": "3148 S 1100 W, Salt Lake City, UT 84119",
+          "arrival_time": "2000-01-01T08:57:40",
           "status": "ON TIME"
         }
       ]
@@ -735,73 +681,46 @@
       "stops": [
         {
           "package_ids": [
-            39,
-            60,
-            126
+            107,
+            59
+          ],
+          "address": "450 E Vine St, Murray, UT 84107",
+          "arrival_time": "2000-01-01T08:05:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            42
+          ],
+          "address": "2600 S 600 W, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T08:15:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            119
+          ],
+          "address": "1234 W 2100 S, Salt Lake City, UT 84119",
+          "arrival_time": "2000-01-01T08:19:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            83,
+            51,
+            29,
+            80
+          ],
+          "address": "500 S 400 W, Salt Lake City, UT 84101",
+          "arrival_time": "2000-01-01T08:30:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            50
           ],
           "address": "1330 2100 S, Salt Lake City, UT 84106",
-          "arrival_time": "2000-01-01T08:35:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            5
-          ],
-          "address": "1900 W North Temple, Salt Lake City, UT 84116",
-          "arrival_time": "2000-01-01T08:50:20",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            146
-          ],
-          "address": "2250 N 1200 W, Salt Lake City, UT 84116",
-          "arrival_time": "2000-01-01T08:53:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            56,
-            152
-          ],
-          "address": "2100 N Redwood Rd, Salt Lake City, UT 84116",
-          "arrival_time": "2000-01-01T08:56:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            163
-          ],
-          "address": "9800 S Redwood Rd, South Jordan, UT 84095",
-          "arrival_time": "2000-01-01T09:46:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            54,
-            129
-          ],
-          "address": "11400 S District Dr, South Jordan, UT 84095",
-          "arrival_time": "2000-01-01T09:53:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            128,
-            157,
-            18
-          ],
-          "address": "11800 S River Heights Dr, South Jordan, UT 84095",
-          "arrival_time": "2000-01-01T09:55:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            144,
-            123
-          ],
-          "address": "9200 S 300 W, West Jordan, UT 84088",
-          "arrival_time": "2000-01-01T10:08:20",
+          "arrival_time": "2000-01-01T08:40:20",
           "status": "ON TIME"
         }
       ]
@@ -811,58 +730,67 @@
       "stops": [
         {
           "package_ids": [
-            116
+            110
           ],
-          "address": "2835 Main St, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T09:33:40",
+          "address": "3148 S 1100 W, Salt Lake City, UT 84119",
+          "arrival_time": "2000-01-01T09:38:00",
           "status": "N/A"
         },
         {
           "package_ids": [
-            183
+            70
           ],
-          "address": "410 S State St, Salt Lake City, UT 84111",
-          "arrival_time": "2000-01-01T09:46:20",
+          "address": "2900 W 2100 S, Salt Lake City, UT 84119",
+          "arrival_time": "2000-01-01T09:42:40",
           "status": "N/A"
         },
         {
           "package_ids": [
-            2,
-            51,
-            88,
-            180,
-            181
-          ],
-          "address": "233 Canyon Rd, Salt Lake City, UT 84103",
-          "arrival_time": "2000-01-01T09:51:00",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            47,
-            107
-          ],
-          "address": "670 S 700 E, Salt Lake City, UT 84102",
-          "arrival_time": "2000-01-01T09:57:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            173,
-            117,
+            10,
             197
           ],
-          "address": "790 E 2100 S, Salt Lake City, UT 84106",
-          "arrival_time": "2000-01-01T10:06:00",
+          "address": "1390 S 2200 W, Salt Lake City, UT 84104",
+          "arrival_time": "2000-01-01T09:46:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            78,
+            221
+          ],
+          "address": "2010 W 500 S, Salt Lake City, UT 84104",
+          "arrival_time": "2000-01-01T09:48:20",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            95
+            61,
+            49,
+            53,
+            112,
+            145
           ],
-          "address": "3120 S Highland Dr, Salt Lake City, UT 84106",
-          "arrival_time": "2000-01-01T10:07:00",
-          "status": "N/A"
+          "address": "1330 2100 S, Salt Lake City, UT 84106",
+          "arrival_time": "2000-01-01T09:54:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            223,
+            19,
+            35
+          ],
+          "address": "790 E 2100 S, Salt Lake City, UT 84106",
+          "arrival_time": "2000-01-01T09:57:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            88
+          ],
+          "address": "2835 Main St, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T10:02:00",
+          "status": "ON TIME"
         }
       ]
     },
@@ -871,75 +799,50 @@
       "stops": [
         {
           "package_ids": [
-            178,
-            73
-          ],
-          "address": "860 E 4800 S, Salt Lake City, UT 84107",
-          "arrival_time": "2000-01-01T09:37:40",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            69
-          ],
-          "address": "1488 4800 S, Salt Lake City, UT 84123",
-          "arrival_time": "2000-01-01T09:40:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            25,
-            97,
-            190
-          ],
-          "address": "10200 S 1300 E, Sandy, UT 84092",
-          "arrival_time": "2000-01-01T10:04:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            189,
-            91,
-            185
-          ],
-          "address": "13200 S Minuteman Dr, Draper, UT 84020",
-          "arrival_time": "2000-01-01T10:15:20",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            45
-          ],
-          "address": "12600 S 900 E, Draper, UT 84020",
-          "arrival_time": "2000-01-01T10:18:40",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            67
-          ],
-          "address": "10600 S Sego Lily Dr, Sandy, UT 84094",
-          "arrival_time": "2000-01-01T10:26:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            137,
-            21,
-            83
+            126
           ],
           "address": "9400 S 700 E, Sandy, UT 84070",
-          "arrival_time": "2000-01-01T10:32:00",
+          "arrival_time": "2000-01-01T09:57:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            128,
+            143,
+            160
+          ],
+          "address": "10600 S Sego Lily Dr, Sandy, UT 84094",
+          "arrival_time": "2000-01-01T10:03:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            179,
+            52,
+            84,
+            196,
+            204
+          ],
+          "address": "12600 S 900 E, Draper, UT 84020",
+          "arrival_time": "2000-01-01T10:11:00",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            132,
-            176,
-            187
+            91,
+            180,
+            199
           ],
-          "address": "3900 S Wasatch Blvd, Salt Lake City, UT 84124",
-          "arrival_time": "2000-01-01T10:55:40",
+          "address": "13200 S Minuteman Dr, Draper, UT 84020",
+          "arrival_time": "2000-01-01T10:14:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            184
+          ],
+          "address": "5025 State St, Murray, UT 84107",
+          "arrival_time": "2000-01-01T10:49:00",
           "status": "N/A"
         }
       ]
@@ -949,88 +852,48 @@
       "stops": [
         {
           "package_ids": [
-            125
+            134,
+            36,
+            82,
+            201
           ],
-          "address": "2920 S Main St, Salt Lake City, UT 84115",
-          "arrival_time": "2000-01-01T08:04:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            136,
-            115
-          ],
-          "address": "3365 S 900 W, Salt Lake City, UT 84119",
-          "arrival_time": "2000-01-01T08:09:20",
+          "address": "3600 W 9000 S, West Jordan, UT 84088",
+          "arrival_time": "2000-01-01T08:56:40",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            174
-          ],
-          "address": "3575 W Valley Central Station bus Loop, West Valley City, UT 84119",
-          "arrival_time": "2000-01-01T08:15:20",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            161,
-            46
+            79
           ],
           "address": "5400 W Daybreak Pkwy, South Jordan, UT 84095",
-          "arrival_time": "2000-01-01T08:48:00",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            48,
-            120
-          ],
-          "address": "1710 S Redwood Rd, Salt Lake City, UT 84104",
-          "arrival_time": "2000-01-01T09:29:00",
+          "arrival_time": "2000-01-01T09:07:20",
           "status": "N/A"
         },
         {
           "package_ids": [
-            114
+            45,
+            66,
+            133
           ],
-          "address": "750 W 900 S, Salt Lake City, UT 84104",
-          "arrival_time": "2000-01-01T09:35:00",
+          "address": "9800 S Redwood Rd, South Jordan, UT 84095",
+          "arrival_time": "2000-01-01T09:16:40",
           "status": "N/A"
         },
         {
           "package_ids": [
-            78,
-            52
+            167,
+            224
           ],
-          "address": "500 S 400 W, Salt Lake City, UT 84101",
-          "arrival_time": "2000-01-01T09:38:20",
+          "address": "11800 S River Heights Dr, South Jordan, UT 84095",
+          "arrival_time": "2000-01-01T09:25:40",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            15,
-            75
+            154
           ],
-          "address": "300 State St, Salt Lake City, UT 84103",
-          "arrival_time": "2000-01-01T09:43:00",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            140
-          ],
-          "address": "233 Canyon Rd, Salt Lake City, UT 84103",
-          "arrival_time": "2000-01-01T09:44:20",
-          "status": "ON TIME"
-        },
-        {
-          "package_ids": [
-            151,
-            8
-          ],
-          "address": "2530 S 500 E, Salt Lake City, UT 84106",
-          "arrival_time": "2000-01-01T09:59:40",
+          "address": "4300 S 1300 E, Millcreek, UT 84117",
+          "arrival_time": "2000-01-01T10:00:00",
           "status": "ON TIME"
         }
       ]
@@ -1040,59 +903,260 @@
       "stops": [
         {
           "package_ids": [
-            42,
-            43
+            6,
+            93
+          ],
+          "address": "5600 S 300 W, Murray, UT 84107",
+          "arrival_time": "2000-01-01T08:40:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            177,
+            181
           ],
           "address": "7100 S 300 W, Midvale, UT 84047",
-          "arrival_time": "2000-01-01T09:44:40",
+          "arrival_time": "2000-01-01T08:45:00",
           "status": "N/A"
         },
         {
           "package_ids": [
-            192,
-            16,
-            36,
-            141
+            115,
+            71,
+            153
+          ],
+          "address": "9200 S 300 W, West Jordan, UT 84088",
+          "arrival_time": "2000-01-01T08:53:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            108,
+            24
           ],
           "address": "8200 S 300 W, West Jordan, UT 84088",
-          "arrival_time": "2000-01-01T09:49:00",
+          "arrival_time": "2000-01-01T08:58:00",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            196
+            120,
+            131,
+            187,
+            213
           ],
-          "address": "8400 S 1300 W, West Jordan, UT 84088",
-          "arrival_time": "2000-01-01T09:55:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            1,
-            38,
-            131
-          ],
-          "address": "3600 W 9000 S, West Jordan, UT 84088",
-          "arrival_time": "2000-01-01T09:59:20",
-          "status": "N/A"
-        },
-        {
-          "package_ids": [
-            124,
-            59
-          ],
-          "address": "7400 S Redwood Rd, West Jordan, UT 84084",
-          "arrival_time": "2000-01-01T10:07:20",
+          "address": "2600 Taylorsville Blvd, Salt Lake City, UT 84118",
+          "arrival_time": "2000-01-01T09:11:40",
           "status": "ON TIME"
         },
         {
           "package_ids": [
-            172,
-            19
+            151,
+            185
+          ],
+          "address": "2300 Parkway Blvd, West Valley City, UT 84119",
+          "arrival_time": "2000-01-01T09:21:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            94,
+            168,
+            209
+          ],
+          "address": "3200 W 3100 S, West Valley City, UT 84119",
+          "arrival_time": "2000-01-01T09:21:20",
+          "status": "ON TIME"
+        }
+      ]
+    },
+    {
+      "truck_id": 12,
+      "stops": [
+        {
+          "package_ids": [
+            15,
+            174
+          ],
+          "address": "750 W 900 S, Salt Lake City, UT 84104",
+          "arrival_time": "2000-01-01T09:42:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            7
+          ],
+          "address": "410 S State St, Salt Lake City, UT 84111",
+          "arrival_time": "2000-01-01T09:46:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            20,
+            43
+          ],
+          "address": "233 Canyon Rd, Salt Lake City, UT 84103",
+          "arrival_time": "2000-01-01T09:51:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            157,
+            169,
+            215,
+            220
+          ],
+          "address": "300 State St, Salt Lake City, UT 84103",
+          "arrival_time": "2000-01-01T09:52:20",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            124
+          ],
+          "address": "600 E 900 South, Salt Lake City, UT 84105",
+          "arrival_time": "2000-01-01T10:00:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            90
+          ],
+          "address": "3595 Main St, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T10:10:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            207,
+            189
+          ],
+          "address": "3800 S West Temple, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T10:14:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            57,
+            3,
+            0,
+            13,
+            102
+          ],
+          "address": "4600 S West Temple, Murray, UT 84107",
+          "arrival_time": "2000-01-01T10:18:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            63,
+            206
+          ],
+          "address": "4400 S 700 E, Salt Lake City, UT 84107",
+          "arrival_time": "2000-01-01T10:23:20",
+          "status": "N/A"
+        }
+      ]
+    },
+    {
+      "truck_id": 13,
+      "stops": [
+        {
+          "package_ids": [
+            9,
+            85
+          ],
+          "address": "2920 S Main St, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T09:34:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            176,
+            198,
+            165,
+            210
+          ],
+          "address": "195 W Oakland Ave, Salt Lake City, UT 84115",
+          "arrival_time": "2000-01-01T09:37:40",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            129,
+            140,
+            170
+          ],
+          "address": "1300 N 5600 W, Salt Lake City, UT 84116",
+          "arrival_time": "2000-01-01T09:57:00",
+          "status": "ON TIME"
+        },
+        {
+          "package_ids": [
+            182,
+            217
+          ],
+          "address": "6100 W 3500 S, West Valley City, UT 84128",
+          "arrival_time": "2000-01-01T10:19:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            14,
+            23
+          ],
+          "address": "4100 S 4000 W, West Valley City, UT 84120",
+          "arrival_time": "2000-01-01T10:27:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            211
+          ],
+          "address": "5100 South 2700 West, Salt Lake City, UT 84118",
+          "arrival_time": "2000-01-01T10:33:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            100
           ],
           "address": "1200 W 7800 S, West Jordan, UT 84088",
-          "arrival_time": "2000-01-01T10:11:40",
-          "status": "ON TIME"
+          "arrival_time": "2000-01-01T10:44:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            1
+          ],
+          "address": "8200 S 300 W, West Jordan, UT 84088",
+          "arrival_time": "2000-01-01T10:49:20",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            208
+          ],
+          "address": "9200 S 300 W, West Jordan, UT 84088",
+          "arrival_time": "2000-01-01T10:53:40",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            171
+          ],
+          "address": "8000 S 700 E, Sandy, UT 84070",
+          "arrival_time": "2000-01-01T11:01:00",
+          "status": "N/A"
+        },
+        {
+          "package_ids": [
+            54,
+            155
+          ],
+          "address": "3900 S Wasatch Blvd, Salt Lake City, UT 84124",
+          "arrival_time": "2000-01-01T11:18:20",
+          "status": "N/A"
         }
       ]
     }
